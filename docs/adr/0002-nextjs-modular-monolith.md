@@ -1,6 +1,6 @@
 # ADR 0002: Next.js modular monolith
 
-- Status: Proposed
+- Status: Approved
 - Date: 2026-12-10
 
 ## Context
