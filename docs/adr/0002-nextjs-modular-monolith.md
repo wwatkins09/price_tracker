@@ -5,7 +5,15 @@
 
 ## Context
 
-The product is a signed-in web app: a person saves product URLs, the app checks prices, and the history is shown in a browser. The repository needs to be understandable in an interview. A split frontend and API, or a multi-service repo, would add process boundaries this product does not need yet. The domain rules (what a price is, when a drop counts) should still be readable without starting from the framework.
+The product is a signed-in web app: a person saves product URLs, the app checks prices, and the history is shown in a browser. The repository needs to be understandable in an interview. The domain rules (what a price is, when a drop counts) should still be readable without starting from the framework.
+
+## Alternatives considered
+
+| Alternative | Why it was not used |
+| --- | --- |
+| Split frontend and API | The only client is the browser. A separate frontend and HTTP API would add a second process, a contract between them, and another deploy before any second client exists. |
+| Multi-service repo | Sign-in, price checks, and history are one flow. Separate services would add network boundaries and deploys this product does not need yet. |
+| Next.js app with rules in the routes | One process would be enough, but a price and a drop would live in route handlers and components. A reader would have to start from the framework to find them. |
 
 ## Decision
 
