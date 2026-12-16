@@ -15,7 +15,7 @@ tests/unit
 tests/integration
 ```
 
-The layer folders are empty on purpose. Each decision in `docs/adr` is **Proposed**. It becomes Accepted only when the project owner says so, and the code for it waits until then.
+The layer folders are empty on purpose. Code for a decision waits until the project owner approves that record. Status for each record is in `docs/adr`.
 
 ## Commands
 
