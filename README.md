@@ -15,7 +15,7 @@ tests/unit
 tests/integration
 ```
 
-Domain and application stay empty until a record needs them. Database code for the approved ADR 0003 lives in `src/infrastructure/db`. Status for each record is in `docs/adr`.
+Domain and application stay empty until a record needs them. Database code for the accepted ADR 0003 lives in `src/infrastructure/db`. Status for each record is in `docs/adr`.
 
 ## Commands
 
@@ -29,4 +29,4 @@ pnpm db:generate  # write SQL migrations from the Drizzle schema
 pnpm db:down
 ```
 
-Node.js 22 is pinned in `.nvmrc`. Postgres is the only service in `docker-compose.yml`. ADR 0003 is approved: the schema is Drizzle in `src/infrastructure/db`, SQL migrations are committed in `drizzle/`, and tests apply those migrations to PGlite.
+Node.js 22 is pinned in `.nvmrc`. Postgres is the only service in `docker-compose.yml`. ADR 0003 is accepted: the schema is Drizzle in `src/infrastructure/db`, SQL migrations are committed in `drizzle/`, and tests apply those migrations to PGlite.

@@ -1,6 +1,6 @@
 # ADR 0003: PostgreSQL and Drizzle
 
-- Status: Approved
+- Status: Accepted
 - Date: 2026-12-10
 
 ## Context

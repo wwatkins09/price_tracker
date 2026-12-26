@@ -1,6 +1,6 @@
 # ADR 0001: Record architecture decisions
 
-- Status: Approved
+- Status: Accepted
 - Date: 2026-12-10
 
 ## Context
