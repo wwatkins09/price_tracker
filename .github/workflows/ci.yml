@@ -24,6 +24,13 @@ jobs:
       - name: Install dependencies
         run: pnpm install --frozen-lockfile
 
+      - name: Check committed SQL matches the schema
+        run: |
+          pnpm db:generate
+          changes="$(git status --porcelain -- drizzle)"
+          printf '%s\n' "$changes"
+          test -z "$changes"
+
       - name: Check formatting, types, and tests
         run: pnpm check
 
