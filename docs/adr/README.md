@@ -8,7 +8,7 @@ An architectural decision is one that would be costly to reverse, or one a reade
 | ----------------------------------------------- | -------- | ------------------------------------------------------------------------ |
 | [0001](0001-record-architecture-decisions.md)   | Approved | Keep ADRs in this format, and accept them only with the owner's approval |
 | [0002](0002-nextjs-modular-monolith.md)         | Approved | One Next.js app, with a domain that does not import the framework        |
-| [0003](0003-postgresql-and-drizzle.md)          | Proposed | PostgreSQL, Drizzle, and committed SQL migrations                        |
+| [0003](0003-postgresql-and-drizzle.md)          | Approved | PostgreSQL, Drizzle, and committed SQL migrations                        |
 | [0004](0004-server-side-sessions.md)            | Proposed | Email and password, with the session kept in Postgres                    |
 | [0005](0005-structured-data-price-fetching.md)  | Proposed | Read public price data from the product page                             |
 | [0006](0006-in-process-scheduler.md)            | Proposed | Recheck prices from inside the app process                               |
